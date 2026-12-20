@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "For educational and academic use, please credit the author as follows."
+title: "VétoCare"
+type: software
+version: 1.0.0
+date-released: 2026-12-20
+authors:
+  - given-names: Mohammed
+    family-names: Talbani
+license: LicenseRef-VetoCare

@@ -1,0 +1,271 @@
+/* © 2026 Mohammed Talbani. Tous droits réservés ; usage éducatif autorisé. Voir LICENSE. */
+.op-workspace {
+  display: grid;
+  gap: 20px;
+}
+.op-heading h1 {
+  margin: 7px 0 4px;
+}
+.op-heading p,
+.op-panel-title p,
+.op-muted {
+  color: var(--muted, #697580);
+  margin: 4px 0;
+}
+.op-panel {
+  padding: 22px;
+}
+.op-panel-title {
+  margin-bottom: 16px;
+}
+.op-panel-title h2,
+.op-panel-title h3 {
+  margin: 0;
+}
+.op-list {
+  display: grid;
+  gap: 10px;
+}
+.op-item,
+.op-invoice {
+  border: 1px solid #dce7e5;
+  border-radius: 16px;
+  padding: 15px;
+  background: #fff;
+}
+.op-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.op-item-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 180px;
+}
+.op-item-main small,
+.op-slot small {
+  display: block;
+  color: #637781;
+  margin-top: 3px;
+}
+.op-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #e2f3ed;
+  color: #18745d;
+}
+.op-pill {
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #e6efff;
+  color: #355c91;
+}
+.op-pill.arrived,
+.op-pill.completed {
+  background: #ddf4e8;
+  color: #1b7353;
+}
+.op-pill.missed {
+  background: #ffebde;
+  color: #9a4c1b;
+}
+.op-pill.in_progress {
+  background: #eee5ff;
+  color: #6544a1;
+}
+.op-actions,
+.op-inline,
+.op-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.op-inline {
+  width: 100%;
+  margin-top: 12px;
+}
+.op-inline input,
+.op-inline select,
+.op-select {
+  border: 1px solid #d4e1df;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  color: #263c40;
+  max-width: 100%;
+}
+.op-toolbar {
+  justify-content: space-between;
+}
+.op-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(100px, 1fr));
+  gap: 8px;
+  overflow-x: auto;
+}
+.op-calendar section {
+  background: #f3f8f6;
+  border: 1px solid #e0ebe7;
+  border-radius: 14px;
+  padding: 9px;
+  min-height: 130px;
+}
+.op-calendar h3 {
+  font-size: 0.85rem;
+  margin: 4px 0 12px;
+}
+.op-slot {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 1px solid #d4e6df;
+  background: white;
+  border-radius: 10px;
+  margin: 6px 0;
+  padding: 8px;
+  color: #225a49;
+  cursor: pointer;
+}
+.op-slot.occupied {
+  background: #d9eee5;
+}
+.op-slot span {
+  display: block;
+  font-size: 0.75rem;
+  margin-top: 4px;
+}
+.op-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+.op-metrics > div {
+  background: #e5f4ee;
+  border: 1px solid #cfe7dc;
+  border-radius: 17px;
+  padding: 18px;
+  display: grid;
+  gap: 5px;
+  color: #215a49;
+}
+.op-metrics strong {
+  font-size: 1.65rem;
+}
+.op-metrics span,
+.op-line small {
+  font-size: 0.83rem;
+}
+.op-line {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e1e9e7;
+  flex-wrap: wrap;
+}
+.op-invoice {
+  margin: 10px 0;
+}
+.op-total {
+  font-size: 1.1rem;
+}
+.op-settings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  align-items: end;
+}
+.op-notice {
+  background: #fff2d9;
+  border: 1px solid #edd8aa;
+  color: #725322;
+  padding: 12px 16px;
+  border-radius: 12px;
+}
+.op-muted {
+  font-size: 0.9rem;
+  padding: 8px 0;
+}
+.op-workspace h3 {
+  margin-top: 15px;
+}
+.op-workspace button {
+  cursor: pointer;
+}
+.op-workspace button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+@media (max-width: 700px) {
+  .op-panel {
+    padding: 15px;
+  }
+  .op-item {
+    align-items: flex-start;
+  }
+  .op-actions {
+    width: 100%;
+  }
+  .op-calendar {
+    grid-template-columns: repeat(7, 120px);
+  }
+}
+@media print {
+  body:has(.op-print-target) * {
+    visibility: hidden;
+  }
+  body:has(.op-print-target) .op-print-target,
+  body:has(.op-print-target) .op-print-target * {
+    visibility: visible;
+  }
+  body:has(.op-print-target) .op-print-target {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border: 0;
+  }
+  body:has(.op-print-target) .op-print-target .op-actions,
+  body:has(.op-print-target) .op-print-target form {
+    display: none;
+  }
+}
+
+.op-chart {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  justify-content: space-around;
+  min-height: 150px;
+}
+.op-chart > div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  gap: 6px;
+  min-width: 0;
+}
+.op-chart i {
+  display: block;
+  width: 60%;
+  max-width: 50px;
+  background: #65b397;
+  border-radius: 8px 8px 2px 2px;
+}
+.op-chart small {
+  font-size: 0.7rem;
+  text-align: center;
+}

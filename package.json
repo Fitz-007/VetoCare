@@ -1,0 +1,35 @@
+{
+  "name": "cabinet-veterinaire",
+  "private": true,
+  "author": "Mohammed Talbani",
+  "license": "SEE LICENSE IN LICENSE",
+  "copyright": "© 2026 Mohammed Talbani. All rights reserved. Educational use permitted. See LICENSE.",
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/clinic/*.test.js server/*.test.js",
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\" \"server/**/*.js\" clinic-server.js vite.config.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "^5.2.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.2.0",
+    "cities.json": "1.1.67",
+    "flag-icons": "7.9.0",
+    "lucide-react": "^0.468.0",
+    "mysql2": "^3.14.0",
+    "pg": "^8.23.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.3",
+    "prettier": "^3.10.3",
+    "vite": "^8.1.1"
+  }
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="65 12 420 288" fill="none"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:creator>Mohammed Talbani</dc:creator><dc:rights>© 2026 Mohammed Talbani. All rights reserved. Educational use permitted. See LICENSE.</dc:rights></metadata>
+<defs>
+ <linearGradient id="dog" x1="120" y1="65" x2="285" y2="260" gradientUnits="userSpaceOnUse"><stop stop-color="#F8C678"/><stop offset="1" stop-color="#CE8147"/></linearGradient>
+ <linearGradient id="cat" x1="310" y1="65" x2="402" y2="270" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF1D4"/><stop offset="1" stop-color="#E9C79A"/></linearGradient>
+ <linearGradient id="halo" x1="110" y1="20" x2="421" y2="290" gradientUnits="userSpaceOnUse"><stop stop-color="#80B6A0" stop-opacity=".32"/><stop offset="1" stop-color="#A4C9AB" stop-opacity=".06"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<circle cx="285" cy="158" r="145" fill="url(#halo)" stroke="#A8CEB6" stroke-opacity=".38"/>
+<circle cx="285" cy="158" r="127" stroke="#A8CEB6" stroke-opacity=".2" stroke-dasharray="3 7"/>
+<path d="M93 253c59 24 289 25 377-2" stroke="#B3D4B5" stroke-opacity=".3" stroke-width="2"/>
+<ellipse cx="286" cy="264" rx="145" ry="12" fill="#082C26" opacity=".36" filter="url(#shadow)"/>
+<!-- dog body -->
+<path d="M141 278c3-51 14-78 47-96l64-2c28 22 41 55 45 98z" fill="url(#dog)" stroke="#734C32" stroke-width="2"/>
+<path d="M184 197c7 26 17 57 32 82h47c-5-43-10-68-25-88z" fill="#F9D99D"/>
+<path d="M156 248c8-15 14-22 24-29m-7 44c3-11 7-17 14-24" stroke="#A4623C" stroke-width="2" stroke-linecap="round"/>
+<!-- ears -->
+<path d="M175 67c-31 1-53 22-62 57-5 20-1 53 13 66 11 9 27 2 34-10 13-23 14-65 32-92z" fill="#AC663D" stroke="#74482F" stroke-width="2.5"/>
+<path d="M248 65c29-1 52 20 61 55 6 23 6 46-6 60-11 10-25 4-32-11-11-24-14-57-28-78z" fill="#A76039" stroke="#74482F" stroke-width="2.5"/>
+<path d="M134 151c2-25 8-44 23-61m132 62c-2-24-8-42-17-57" stroke="#D38C52" stroke-width="3" stroke-linecap="round"/>
+<!-- head -->
+<path d="M153 119c-1-42 25-69 59-72 38-4 67 19 72 56 4 29-2 60-16 78-13 19-33 28-57 25-27-3-48-18-54-40-4-13-5-30-4-47z" fill="url(#dog)" stroke="#74482F" stroke-width="2.5"/>
+<path d="M207 49c-13 20-13 41-8 58 5 15 8 29 3 45l31 13c10-23 9-43 0-62-10-21-13-41-8-55z" fill="#FFE1A7" opacity=".95"/>
+<path d="M161 111c4-17 15-27 28-28 10 1 14 10 12 22-3 15-10 23-21 25-12 2-20-5-19-19z" fill="#B67041" opacity=".72"/>
+<path d="M176 113c4-6 11-8 16-4m55-2c6-3 13-1 17 5" stroke="#70452D" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="187" cy="115" rx="5" ry="7" fill="#38291F"/><ellipse cx="253" cy="114" rx="5" ry="7" fill="#38291F"/>
+<circle cx="189" cy="112" r="1.7" fill="#FFF3D4"/><circle cx="255" cy="112" r="1.7" fill="#FFF3D4"/>
+<path d="M181 145c3-18 20-28 40-27 22 1 39 13 40 30 1 21-18 39-40 40-25 0-44-17-40-43z" fill="#F8D69B" stroke="#AB754A" stroke-width="1.5"/>
+<path d="M208 137c1-7 9-10 16-10 8 0 16 3 17 9 0 6-9 12-16 13-7 0-17-6-17-12z" fill="#483126"/>
+<path d="M225 148v11m0 0c-6 9-15 10-23 3m23-3c6 9 17 10 24 1" stroke="#65412B" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M216 168c5 3 12 3 18-1-1 10-6 14-10 14-5 0-8-6-8-13z" fill="#DA886D"/>
+<path d="M175 139l-9 2m99-4 9 2" stroke="#A96C42" stroke-width="2" stroke-linecap="round"/>
+<!-- collar -->
+<path d="M174 190c18 18 58 28 89 0l3 11c-27 26-70 24-96-1z" fill="#397969" stroke="#285C50" stroke-width="2"/>
+<path d="M224 207l1 9" stroke="#9D6E3B" stroke-width="2"/><circle cx="225" cy="222" r="7" fill="#F6BE65" stroke="#A87539" stroke-width="1.5"/>
+<!-- cat body and tail -->
+<path d="M398 265c29-3 47-15 49-33 1-14-9-20-16-16-8 5-1 12-4 19-4 9-15 12-28 12z" fill="#E2B985" stroke="#8D6547" stroke-width="2"/>
+<path d="M292 278c2-39 10-69 34-88l57 1c25 20 33 55 35 87z" fill="url(#cat)" stroke="#8D6547" stroke-width="2"/>
+<path d="M327 210c-8 17-11 45-10 68h66c1-30-5-53-13-69z" fill="#FFF0D3"/>
+<path d="M307 231l14 6m-18 5 13 5m82-16-12 6m17 5-14 6" stroke="#C18B57" stroke-width="3" stroke-linecap="round"/>
+<!-- cat head ears -->
+<path d="M297 107l-2-51c0-5 3-6 7-3l36 27c14-4 26-4 39 0l32-27c4-3 7-1 7 4l-3 51c9 12 11 29 7 45-6 26-31 46-62 47-31 0-59-17-66-43-5-20-2-37 5-50z" fill="url(#cat)" stroke="#8D6547" stroke-width="2.5"/>
+<path d="M305 90l-2-27 24 20zM390 83l17-20-2 28z" fill="#D99B82" stroke="#AD775E" stroke-width="1.5"/>
+<path d="M336 81l7 20 5-22m9-1 3 23 8-22" fill="#D69F67" stroke="#C18B56" stroke-width="2" stroke-linejoin="round"/>
+<path d="M295 121l15 5m-18 4 15 5m108-14-14 5m17 4-15 5" stroke="#B88353" stroke-width="3" stroke-linecap="round"/>
+<path d="M309 132c6-8 15-9 23-3-3 8-9 13-15 12-4-1-7-4-8-9zM376 129c8-6 17-5 23 3-1 5-5 9-10 9-6 0-11-4-13-12z" fill="#719C77" stroke="#6F6848" stroke-width="1.5"/>
+<path d="M321 127v12m66-12v12" stroke="#314838" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M346 151c4-4 12-4 17 0l-8 7z" fill="#BE806E" stroke="#9E6957" stroke-width="1.5"/>
+<path d="M355 158v7m0 0c-5 6-11 7-17 2m17-2c5 6 11 7 17 2" stroke="#805C48" stroke-width="2" stroke-linecap="round"/>
+<path d="M324 153l-30-3m31 9-33 5m94-11 29-3m-28 9 32 5" stroke="#88694E" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M320 185c17 12 53 14 72-1l2 8c-22 14-54 14-76 1z" fill="#C38460" stroke="#9E664B" stroke-width="1.5"/>
+<circle cx="356" cy="204" r="5" fill="#F7C776" stroke="#A87539"/>
+<!-- decorative medical accents -->
+<g stroke="#C7E2C4" stroke-width="2" stroke-linecap="round" opacity=".85">
+ <path d="M102 55v15m-7.5-7.5h15M445 91v20m-10-10h20M462 187v12m-6-6h12"/>
+ <path d="M75 117l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" stroke-width="1.5"/>
+</g>
+<g fill="#C7E2C4" opacity=".7"><circle cx="111" cy="92" r="2.5"/><circle cx="440" cy="143" r="2"/><circle cx="424" cy="50" r="3"/><circle cx="87" cy="204" r="2"/></g>
+</svg>

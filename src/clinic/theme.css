@@ -1,0 +1,196 @@
+/* © 2026 Mohammed Talbani. Tous droits réservés ; usage éducatif autorisé. Voir LICENSE. */
+.welcome-theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+.login-screen {
+  position: relative;
+}
+html[data-theme='light'] {
+  color-scheme: light;
+}
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --ink: #e1eee8;
+  --muted: #a4b8ae;
+  --green: #82cbb0;
+  --deep: #c1f0da;
+  --line: #30443b;
+  --paper: #1c2a24;
+  --canvas: #111a16;
+  color: var(--ink);
+  background: var(--canvas);
+}
+html[data-theme='dark'] body,
+html[data-theme='dark'] .app-shell {
+  background: var(--canvas);
+  color: var(--ink);
+}
+html[data-theme='dark'] .panel,
+html[data-theme='dark'] .stat-card,
+html[data-theme='dark'] .modal,
+html[data-theme='dark'] .search-results,
+html[data-theme='dark'] .welcome-card,
+html[data-theme='dark'] .op-item,
+html[data-theme='dark'] .op-invoice {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--line);
+  box-shadow: 0 5px 18px #0002;
+}
+html[data-theme='dark'] .topbar {
+  background: #18241f;
+  border-color: var(--line);
+}
+html[data-theme='dark'] aside.sidebar {
+  --nav-bg: #19251f;
+  --nav-text: #a4b8ae;
+  --nav-strong: #e1eee8;
+  --nav-soft: #24352c;
+  --nav-line: #30443b;
+  --nav-on: #a6e4c5;
+  box-shadow: 0 12px 35px #0003;
+}
+html[data-theme='dark'] aside.sidebar .nav-cta {
+  background: linear-gradient(135deg, #22684e, #368566);
+}
+html[data-theme='dark'] .brand-mark {
+  color: #61ad8b;
+}
+html[data-theme='dark'] .stat-value,
+html[data-theme='dark'] .stat-label,
+html[data-theme='dark'] .panel-heading h2,
+html[data-theme='dark'] .modal h2,
+html[data-theme='dark'] .page-intro h1,
+html[data-theme='dark'] .clinic-table td strong,
+html[data-theme='dark'] .time-text,
+html[data-theme='dark'] .reminder-copy strong,
+html[data-theme='dark'] .welcome-form h1 {
+  color: var(--ink);
+}
+html[data-theme='dark'] .breadcrumb,
+html[data-theme='dark'] .cell-sub,
+html[data-theme='dark'] .stat-foot,
+html[data-theme='dark'] .reminder-copy small,
+html[data-theme='dark'] .section-kicker,
+html[data-theme='dark'] .content-footer,
+html[data-theme='dark'] .form-field span,
+html[data-theme='dark'] .op-item-main small,
+html[data-theme='dark'] .op-slot small {
+  color: var(--muted);
+}
+html[data-theme='dark'] .global-search,
+html[data-theme='dark'] .inline-search,
+html[data-theme='dark'] .date-filter,
+html[data-theme='dark'] .icon-button,
+html[data-theme='dark'] .bell-button,
+html[data-theme='dark'] .menu-button,
+html[data-theme='dark'] .form-field input,
+html[data-theme='dark'] .form-field select,
+html[data-theme='dark'] .form-field textarea,
+html[data-theme='dark'] .op-inline input,
+html[data-theme='dark'] .op-inline select,
+html[data-theme='dark'] .op-select {
+  background: #23332b;
+  border-color: #3a5044;
+  color: var(--ink);
+}
+html[data-theme='dark'] input::placeholder,
+html[data-theme='dark'] textarea::placeholder {
+  color: #91a69a;
+}
+html[data-theme='dark'] .form-field input:disabled,
+html[data-theme='dark'] .form-field select:disabled {
+  background: #1a2721;
+  color: #9aac9f;
+}
+html[data-theme='dark'] .clinic-table thead,
+html[data-theme='dark'] kbd,
+html[data-theme='dark'] .reminder-note,
+html[data-theme='dark'] .op-calendar section {
+  background: #223129;
+  color: var(--muted);
+}
+html[data-theme='dark'] .clinic-table th,
+html[data-theme='dark'] .clinic-table td,
+html[data-theme='dark'] .panel-bottom,
+html[data-theme='dark'] .reminder-item,
+html[data-theme='dark'] .detail-list > div,
+html[data-theme='dark'] .op-line,
+html[data-theme='dark'] .op-calendar section {
+  border-color: var(--line);
+}
+html[data-theme='dark'] .clinic-table td,
+html[data-theme='dark'] .clinic-table th {
+  color: var(--muted);
+}
+html[data-theme='dark'] .clinic-table tbody tr:hover,
+html[data-theme='dark'] .reminder-item:hover,
+html[data-theme='dark'] .search-results button:hover,
+html[data-theme='dark'] .icon-button:hover,
+html[data-theme='dark'] .bell-button:hover,
+html[data-theme='dark'] .menu-button:hover {
+  background: #293b31;
+}
+html[data-theme='dark'] .secondary-button,
+html[data-theme='dark'] .op-slot {
+  background: #26382e;
+  border-color: #3a5044;
+  color: #d5e9de;
+}
+html[data-theme='dark'] .secondary-button:hover,
+html[data-theme='dark'] .op-slot.occupied {
+  background: #304b3b;
+}
+html[data-theme='dark'] .primary-button {
+  background: #367e5d;
+  color: #fff;
+}
+html[data-theme='dark'] .text-button,
+html[data-theme='dark'] .panel-bottom button {
+  color: #9ed9b7;
+}
+html[data-theme='dark'] .form-hint,
+html[data-theme='dark'] .portal-pet,
+html[data-theme='dark'] .op-metrics > div,
+html[data-theme='dark'] .op-icon {
+  background: #263e30;
+  color: #b8e8cb;
+  border-color: #395542;
+}
+html[data-theme='dark'] .form-error,
+html[data-theme='dark'] .error-banner,
+html[data-theme='dark'] .op-notice {
+  background: #3b2c21;
+  color: #ffd3a8;
+  border-color: #664833;
+}
+html[data-theme='dark'] .login-screen {
+  --welcome-ink: #e1eee8;
+  --welcome-muted: #a4b8ae;
+  background:
+    radial-gradient(ellipse at 15% 20%, #234333 0, transparent 43%),
+    radial-gradient(ellipse at 85% 80%, #1b3940 0, transparent 43%), linear-gradient(#ffffff0b 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff0b 1px, transparent 1px), #111a16;
+  background-size:
+    auto,
+    auto,
+    24px 24px,
+    24px 24px,
+    auto;
+}
+html[data-theme='dark'] .welcome-eyebrow {
+  color: #91d8b5;
+}
+@media print {
+  html[data-theme='dark'] {
+    color-scheme: light;
+    background: white;
+    color: #111;
+  }
+  html[data-theme='dark'] .op-invoice-print {
+    background: white;
+    color: #111;
+  }
+}
